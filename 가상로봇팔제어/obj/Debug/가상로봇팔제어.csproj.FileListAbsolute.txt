@@ -1,0 +1,11 @@
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\bin\Debug\가상로봇팔제어.exe.config
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\bin\Debug\가상로봇팔제어.exe
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\bin\Debug\가상로봇팔제어.pdb
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\obj\Debug\가상로봇팔제어.csproj.AssemblyReference.cache
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\obj\Debug\가상로봇팔제어.Form1.resources
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\obj\Debug\가상로봇팔제어.Properties.Resources.resources
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\obj\Debug\가상로봇팔제어.csproj.GenerateResource.cache
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\obj\Debug\가상로봇팔제어.csproj.CoreCompileInputs.cache
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\obj\Debug\가상로봇팔제어.exe
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\obj\Debug\가상로봇팔제어.pdb
+C:\Users\pms19\Desktop\C#\가상로봇팔제어\obj\Debug\가상로봇팔제어.exe.config

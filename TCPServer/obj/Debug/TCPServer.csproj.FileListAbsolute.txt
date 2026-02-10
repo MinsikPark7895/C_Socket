@@ -1,0 +1,10 @@
+C:\Users\pms19\Desktop\C#\TCPServer\bin\Debug\TCPServer.exe.config
+C:\Users\pms19\Desktop\C#\TCPServer\bin\Debug\TCPServer.exe
+C:\Users\pms19\Desktop\C#\TCPServer\bin\Debug\TCPServer.pdb
+C:\Users\pms19\Desktop\C#\TCPServer\obj\Debug\TCPServer.csproj.AssemblyReference.cache
+C:\Users\pms19\Desktop\C#\TCPServer\obj\Debug\TCPServer.Form1.resources
+C:\Users\pms19\Desktop\C#\TCPServer\obj\Debug\TCPServer.Properties.Resources.resources
+C:\Users\pms19\Desktop\C#\TCPServer\obj\Debug\TCPServer.csproj.GenerateResource.cache
+C:\Users\pms19\Desktop\C#\TCPServer\obj\Debug\TCPServer.csproj.CoreCompileInputs.cache
+C:\Users\pms19\Desktop\C#\TCPServer\obj\Debug\TCPServer.exe
+C:\Users\pms19\Desktop\C#\TCPServer\obj\Debug\TCPServer.pdb

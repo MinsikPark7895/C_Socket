@@ -1,0 +1,11 @@
+C:\Users\pms19\Desktop\C#\FirstApp\bin\Debug\FirstApp.exe.config
+C:\Users\pms19\Desktop\C#\FirstApp\bin\Debug\FirstApp.exe
+C:\Users\pms19\Desktop\C#\FirstApp\bin\Debug\FirstApp.pdb
+C:\Users\pms19\Desktop\C#\FirstApp\obj\Debug\FirstApp.csproj.AssemblyReference.cache
+C:\Users\pms19\Desktop\C#\FirstApp\obj\Debug\FirstApp.Form1.resources
+C:\Users\pms19\Desktop\C#\FirstApp\obj\Debug\FirstApp.Properties.Resources.resources
+C:\Users\pms19\Desktop\C#\FirstApp\obj\Debug\FirstApp.csproj.GenerateResource.cache
+C:\Users\pms19\Desktop\C#\FirstApp\obj\Debug\FirstApp.csproj.CoreCompileInputs.cache
+C:\Users\pms19\Desktop\C#\FirstApp\obj\Debug\FirstApp.exe
+C:\Users\pms19\Desktop\C#\FirstApp\obj\Debug\FirstApp.pdb
+C:\Users\pms19\Desktop\C#\FirstApp\obj\Debug\FirstApp.exe.config

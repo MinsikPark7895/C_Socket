@@ -1,0 +1,11 @@
+C:\Users\pms19\Desktop\C#\그래픽\bin\Debug\그래픽.exe.config
+C:\Users\pms19\Desktop\C#\그래픽\bin\Debug\그래픽.exe
+C:\Users\pms19\Desktop\C#\그래픽\bin\Debug\그래픽.pdb
+C:\Users\pms19\Desktop\C#\그래픽\obj\Debug\그래픽.csproj.AssemblyReference.cache
+C:\Users\pms19\Desktop\C#\그래픽\obj\Debug\그래픽.Form1.resources
+C:\Users\pms19\Desktop\C#\그래픽\obj\Debug\그래픽.Properties.Resources.resources
+C:\Users\pms19\Desktop\C#\그래픽\obj\Debug\그래픽.csproj.GenerateResource.cache
+C:\Users\pms19\Desktop\C#\그래픽\obj\Debug\그래픽.csproj.CoreCompileInputs.cache
+C:\Users\pms19\Desktop\C#\그래픽\obj\Debug\그래픽.exe
+C:\Users\pms19\Desktop\C#\그래픽\obj\Debug\그래픽.pdb
+C:\Users\pms19\Desktop\C#\그래픽\obj\Debug\그래픽.exe.config
